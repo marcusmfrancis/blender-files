@@ -6,9 +6,12 @@ Free Blender scenes from my films. Everything is packed inside each file.
 |---|---|---|
 | Track Day | [files.octane.house/track-day](https://files.octane.house/track-day) | [Download, 506 MB](https://github.com/marcusmfrancis/blender-files/releases/download/track-day/OctaneHouse_TrackDay_2K.blend) |
 | F1 build | [files.octane.house/f1](https://files.octane.house/f1) | [Download, 197 MB](https://github.com/marcusmfrancis/blender-files/releases/download/f1/OctaneHouse_F1Build.blend) |
+| Vegas | [files.octane.house/vegas](https://files.octane.house/vegas) | [Download, 182 MB](https://github.com/marcusmfrancis/blender-files/releases/download/vegas/OctaneHouse_Vegas.blend) |
 
 Needs Blender 5.3 or newer. Credits are in the READ ME inside each file. If you use one, tag [@marcusmfrancis](https://www.instagram.com/marcusmfrancis/).
 
 Track Day car: "Ferrari Testarossa" by li_osh, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed.
 
 F1 build car: 2026 Ferrari SF-26 by Dave Love. Gloves: layne. Both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited. Team and sponsor logos removed.
+
+Vegas cars: four 2026 F1 models by [Dave Love](https://sketchfab.com/Tyler_Dave), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited. Team and sponsor logos removed.
