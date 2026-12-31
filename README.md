@@ -8,6 +8,7 @@ Free Blender scenes from my films. Everything is packed inside each file.
 | F1 build | [files.octane.house/f1](https://files.octane.house/f1) | [Download, 197 MB](https://github.com/marcusmfrancis/blender-files/releases/download/f1/OctaneHouse_F1Build.blend) |
 | Vegas | [files.octane.house/vegas](https://files.octane.house/vegas) | [Download, 182 MB](https://github.com/marcusmfrancis/blender-files/releases/download/vegas/OctaneHouse_Vegas.blend) |
 | F1 pit stop | [files.octane.house/pit](https://files.octane.house/pit) | [Download, 173 MB](https://github.com/marcusmfrancis/blender-files/releases/download/pit/OctaneHouse_PitStop.blend) |
+| Rolex Day-Date | [files.octane.house/watch](https://files.octane.house/watch) | [Download, 18 MB](https://github.com/marcusmfrancis/blender-files/releases/download/watch/OctaneHouse_Watch.blend) |
 
 Needs Blender 5.3 or newer. Credits are in the READ ME inside each file. If you use one, tag [@marcusmfrancis](https://www.instagram.com/marcusmfrancis/).
 
@@ -18,3 +19,5 @@ F1 build car: 2026 Ferrari SF-26 by Dave Love. Gloves: layne. Both [CC BY 4.0](h
 Vegas cars: four 2026 F1 models by [Dave Love](https://sketchfab.com/Tyler_Dave), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited. Team and sponsor logos removed.
 
 F1 pit stop car: 2026 Ferrari SF-26 by [Dave Love](https://sketchfab.com/Tyler_Dave). Gloves: Racing gloves by layne. Both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited. Not made or endorsed by Ferrari, Formula 1 or any sponsor.
+
+Rolex Day-Date: modelled from scratch. Sky reflections: Dikhololo Night by Greg Zaal, [Poly Haven](https://polyhaven.com/), CC0. Not made or endorsed by Rolex. ROLEX, DAY-DATE and the crown are trademarks of Rolex SA.
