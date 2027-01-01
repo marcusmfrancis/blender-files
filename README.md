@@ -9,8 +9,9 @@ Free Blender scenes from my films. Everything is packed inside each file.
 | Vegas | [files.octane.house/vegas](https://files.octane.house/vegas) | [Download, 182 MB](https://github.com/marcusmfrancis/blender-files/releases/download/vegas/OctaneHouse_Vegas.blend) |
 | F1 pit stop | [files.octane.house/pit](https://files.octane.house/pit) | [Download, 173 MB](https://github.com/marcusmfrancis/blender-files/releases/download/pit/OctaneHouse_PitStop.blend) |
 | Rolex Day-Date | [files.octane.house/watch](https://files.octane.house/watch) | [Download, 18 MB](https://github.com/marcusmfrancis/blender-files/releases/download/watch/OctaneHouse_Watch.blend) |
+| Ghost | [files.octane.house/ghost](https://files.octane.house/ghost) | [Download, 215 MB](https://github.com/marcusmfrancis/blender-files/releases/download/ghost/OctaneHouse_Ghost_2K.blend) |
 
-Needs Blender 5.3 or newer. Credits are in the READ ME inside each file. If you use one, tag [@marcusmfrancis](https://www.instagram.com/marcusmfrancis/).
+Needs Blender 5.3 or newer. Vegas also opens in 5.2. Credits are in the READ ME inside each file. If you use one, tag [@marcusmfrancis](https://www.instagram.com/marcusmfrancis/).
 
 Track Day car: "Ferrari Testarossa" by li_osh, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed.
 
@@ -21,3 +22,5 @@ Vegas cars: four 2026 F1 models by [Dave Love](https://sketchfab.com/Tyler_Dave)
 F1 pit stop car: 2026 Ferrari SF-26 by [Dave Love](https://sketchfab.com/Tyler_Dave). Gloves: Racing gloves by layne. Both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited. Not made or endorsed by Ferrari, Formula 1 or any sponsor.
 
 Rolex Day-Date: modelled from scratch. Sky reflections: Dikhololo Night by Greg Zaal, [Poly Haven](https://polyhaven.com/), CC0. Not made or endorsed by Rolex. ROLEX, DAY-DATE and the crown are trademarks of Rolex SA.
+
+Ghost car: "Ferrari Testarossa" by li_osh, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed. Concrete: [Poly Haven](https://polyhaven.com/), CC0. Fan work, not made or endorsed by Ferrari.
